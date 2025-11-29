@@ -1,0 +1,86 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #7a0c0c, #b30d0d);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.login-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+}
+
+.login-container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #7a0c0c;
+  margin-bottom: 5px;
+}
+
+.sub {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #b30d0d;
+  outline: none;
+}
+
+button {
+  background: #b30d0d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #7a0c0c;
+  transform: scale(1.05);
+}
+
+a {
+  color: #b30d0d;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
